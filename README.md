@@ -34,20 +34,21 @@ const ali = {
 
 <div align="center">
 
+<h4>Frontend</h4>
 
-**Frontend**
+<p><img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,tailwind,sass,bootstrap,materialui,figma&perline=6&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Redux, HTML, CSS, Tailwind, Sass, Bootstrap, MUI, Figma" /></p>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,tailwind,sass,bootstrap,materialui,figma&perline=6&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Redux, HTML, CSS, Tailwind, Sass, Bootstrap, MUI, Figma" />
+<br />
 
+<h4>Backend &amp; Database</h4>
 
-**Backend & Database**
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,python&theme=dark" alt="Node.js, Express, NestJS, MongoDB, Python" /></p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,python&theme=dark" alt="Node.js, Express, NestJS, MongoDB, Python" />
+<br />
 
+<h4>DevOps &amp; Tools</h4>
 
-**DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,linux&theme=dark" alt="Git, GitHub, GitHub Actions, Linux" />
+<p><img src="https://skillicons.dev/icons?i=git,github,githubactions,linux&theme=dark" alt="Git, GitHub, GitHub Actions, Linux" /></p>
 
 </div>
 
