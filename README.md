@@ -5,7 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Next.js+%2B+TypeScript+on+the+front;Node.js+%2B+NestJS+on+the+back;Shipping+with+GitHub+Actions" alt="Typing intro" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ali-mohebbi-developer)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ali_mohebbi_developer)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alimohebbi565@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=ali-mohebbi-developer&label=Profile%20views&color=0e75b6&style=flat)
