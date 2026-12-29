@@ -36,14 +36,17 @@ const ali = {
 
 
 **Frontend**
+
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,tailwind,sass,bootstrap,materialui,figma&perline=6&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Redux, HTML, CSS, Tailwind, Sass, Bootstrap, MUI, Figma" />
 
 
 **Backend & Database**
+
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,python&theme=dark" alt="Node.js, Express, NestJS, MongoDB, Python" />
 
 
 **DevOps & Tools**
+
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux&theme=dark" alt="Git, GitHub, GitHub Actions, Linux" />
 
 </div>
